@@ -35,4 +35,4 @@ Para el ejercicio de clase, puedes reservar `200px` de altura para los párrafos
 - Diseños: carpeta `design/`.
 - Iconos: carpeta `images/`.
 - Ayuda para consultar una IA: `prompt-para-ia.md`.
-- La rama `solution` contiene una posible solución para revisar al terminar.
+- [Descargar una posible solución en ZIP](https://github.com/omiras/3-column-preview-card-component-main/archive/refs/heads/solution.zip) para revisarla al terminar.
