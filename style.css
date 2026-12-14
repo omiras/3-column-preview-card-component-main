@@ -22,9 +22,7 @@ body {
 }
 
 .cars {
-    width: min(100%, 920px);
     border-radius: 8px;
-    overflow: hidden;
 }
 
 .cars>article {
@@ -86,6 +84,9 @@ p {
 @media (min-width: 900px) {
     .cars {
         display: flex;
+        overflow: hidden;
+        max-width: 920px;
+
     }
 
     .cars p {
