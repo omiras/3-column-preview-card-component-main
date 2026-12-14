@@ -41,7 +41,7 @@ body {
     background: hsl(179, 100%, 13%);
 }
 
-h1 {
+h2 {
     color: var(--light-grey);
     font: 700 2.5rem 'Big Shoulders Display', cursive;
     text-transform: uppercase;
