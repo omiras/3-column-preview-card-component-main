@@ -23,7 +23,7 @@ Construye desde cero el HTML y el CSS del componente de tres tarjetas. Empieza p
 
 ## Pasos
 
-1. Crea una estructura semántica con un contenido principal y tres tarjetas. Añade imágenes, títulos, párrafos y enlaces. Como el diseño no tiene un título general, usa un `h1` visible para cada tarjeta.
+1. Crea una estructura semántica con un contenido principal y tres tarjetas. Añade imágenes, títulos `h2`, párrafos y enlaces. Este componente aislado no incluye el `h1` de la página en la que podría integrarse.
 2. Aplica colores, tipografía y espaciado para la vista móvil.
 3. Prueba la página a distintos anchos. Añade una media query para mostrar las tres tarjetas en horizontal en pantallas amplias.
 4. Comprueba que se puede navegar por los enlaces con el teclado y que el foco se ve.
