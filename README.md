@@ -10,10 +10,10 @@ Construye desde cero el HTML y el CSS del componente de tres tarjetas. Empieza p
 
 | Uso | Valor |
 | --- | --- |
-| Tarjeta Sedans | `hsl(31, 77%, 52%)` |
+| Tarjeta Sedans | `hsl(31, 77%, 30%)` |
 | Tarjeta SUVs | `hsl(184, 100%, 22%)` |
 | Tarjeta Luxury | `hsl(179, 100%, 13%)` |
-| Párrafos | `hsla(0, 0%, 100%, 0.75)` |
+| Párrafos | `hsla(0, 0%, 100%, 0.8)` |
 | Fondo, títulos y botones | `hsl(0, 0%, 95%)` |
 
 ## Tipografía
@@ -29,6 +29,8 @@ Construye desde cero el HTML y el CSS del componente de tres tarjetas. Empieza p
 4. Comprueba que se puede navegar por los enlaces con el teclado y que el foco se ve.
 
 Para el ejercicio de clase, puedes reservar `200px` de altura para los párrafos en la vista de escritorio y observar si los botones se alinean. Después prueba qué ocurre al estrechar la pantalla o ampliar el texto.
+
+La solución oscurece el naranja y aumenta ligeramente la opacidad del texto respecto a la paleta original para mejorar el contraste. Usa `min-height` en los párrafos: mantiene la alineación con este contenido y permite que crezcan si el texto necesita más espacio.
 
 ## Material
 

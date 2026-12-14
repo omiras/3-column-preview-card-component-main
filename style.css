@@ -1,5 +1,6 @@
 :root {
     --light-grey: hsl(0, 0%, 95%);
+    --sedan: hsl(31, 77%, 30%);
 }
 
 
@@ -21,16 +22,18 @@ body {
 }
 
 .cars {
+    width: min(100%, 920px);
     border-radius: 8px;
+    overflow: hidden;
 }
 
 .cars>article {
     padding: 3rem;
-    color: hsla(0, 0%, 100%, 0.75);
+    color: hsla(0, 0%, 100%, 0.8);
 }
 
 .cars__sedan {
-    background: hsl(31, 77%, 52%);
+    background: var(--sedan);
 }
 
 .cars__suvs {
@@ -62,7 +65,7 @@ p {
 }
 
 .cars__sedan .cars__button {
-    color: hsl(31, 77%, 52%);
+    color: var(--sedan);
 }
 
 .cars__suvs .cars__button {
@@ -80,14 +83,18 @@ p {
 }
 
 
-@media (min-width: 768px) {
+@media (min-width: 900px) {
     .cars {
         display: flex;
-        max-width: 70%;
+    }
+
+    .cars > article {
+        flex: 1;
+        min-width: 0;
     }
 
     .cars p {
-        height: 200px;
+        min-height: 200px;
     }
 
 
