@@ -88,14 +88,8 @@ p {
         display: flex;
     }
 
-    .cars > article {
-        flex: 1;
-        min-width: 0;
-    }
-
     .cars p {
         min-height: 200px;
     }
-
 
 }
