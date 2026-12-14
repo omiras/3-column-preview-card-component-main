@@ -19,6 +19,8 @@ body {
     align-items: center;
     background: var(--light-grey);
     font: 15px 'Lexend Deca', sans-serif;
+    font-size: clamp(15px, 1.2vw, 21px);
+
 }
 
 .cars {
