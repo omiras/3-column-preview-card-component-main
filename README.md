@@ -4,7 +4,7 @@
 
 Construye desde cero el HTML y el CSS del componente de tres tarjetas. Empieza por la vista móvil, con las tarjetas una debajo de otra. Después usa una media query para colocarlas en una fila cuando haya espacio suficiente. Compara tu resultado con `design/mobile-design.jpg` y `design/desktop-design.jpg`.
 
-`index.html` ya incluye el documento básico y la carga de las fuentes. El contenido para copiar y envolver con etiquetas HTML está en `contenido.md`. En `style.css` solo está preparado `box-sizing`.
+`index.html` ya incluye el documento básico, la carga de las fuentes y el contenido sin estructurar para envolver con etiquetas HTML. En `style.css` solo está preparado `box-sizing`.
 
 ## Colores
 
