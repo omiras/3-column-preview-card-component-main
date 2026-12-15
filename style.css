@@ -3,3 +3,99 @@
 *::after {
   box-sizing: border-box;
 }
+
+:root {
+    --light-gray: hsl(0, 0%, 95%);
+    --bright-orange: hsl(31, 77%, 52%);
+    --dark-cyan: hsl(184, 100%, 22%);
+    --very-dark-cyan: hsl(179, 100%, 13%);
+}
+
+body {
+    font-family: 'Lexend Deca';
+    color: hsla(0, 0%, 100%, 0.75);
+    font-size: clamp(18px, 2vw, 24px);
+}
+
+h2 {
+    font-family: 'Big Shoulders Display';
+    color: var(--light-gray);
+    text-transform: uppercase;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Aplicamos border radius y ocultamos las esquinas de cada article */
+.cars {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Selector de hijo directo */
+.cars > article {
+    padding: 2.5rem;
+}
+
+.cars__button {
+    display: inline-block;
+    padding: 0.8rem 1.9rem;
+    border: 2px solid var(--light-gray);
+    background-color: var(--light-gray);;
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+.cars__sedan {
+    background-color: var(--bright-orange);
+}
+
+.cars__suvs {
+    background-color: var(--dark-cyan);
+}
+
+.cars__luxury {
+    background-color: var(--very-dark-cyan);
+}
+
+.cars__sedan .cars__button {
+    color:var(--bright-orange);
+}
+
+.cars__suvs .cars__button {
+    color: var(--dark-cyan);
+}
+
+.cars__luxury .cars__button {
+    color: var(--very-dark-cyan);
+}
+
+.cars__button:hover,
+.cars__button:focus-visible {
+    background-color: transparent;
+    color: var(--light-gray);
+}
+
+/* Las media query no "eliminan" estilos. AÑADEN nuevos, que gracias a la especificidad CSS, te permite sobreescribir algunas propoiedades CSS */
+@media (min-width: 1000px) {
+    .cars {
+        display: flex;
+        max-width: 1100px;
+    }
+
+    .cars__button {
+        margin-top: 6rem;
+    }
+
+    body {
+        min-height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+
+
